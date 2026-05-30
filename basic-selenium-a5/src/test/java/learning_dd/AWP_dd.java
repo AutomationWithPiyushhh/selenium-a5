@@ -43,7 +43,6 @@ public class AWP_dd {
 //		create the object for Select <<C>>	
 		Select selLang = new Select(langDD);
 
-
 //		perform the task
 		selLang.selectByIndex(0);
 		selLang.selectByIndex(1);
